@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resultado Compra</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="result-container">
+        <h1>Resultado del Cálculo</h1>
+
+        <p>Nombre del cliente: <strong>{{ nombre }}</strong></p>
+        <p>Total sin descuento: <strong>${{ total_sin }}</strong></p>
+        <p>Monto de descuento aplicado: <strong>${{ descuento }}</strong></p>
+        <hr>
+        <h2>Total a pagar: <strong>${{ total_final }}</strong></h2>
+
+        <a href="/" class="btn-primary" style="background-color: #333;">Volver al Menú</a>
+    </div>
+</body>
+</html>
